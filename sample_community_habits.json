@@ -1,0 +1,67 @@
+[
+  {
+    "id": "habit_1",
+    "title": "Wake up at 6 AM",
+    "description": "Start your day early and productive",
+    "category": "HEALTH",
+    "frequency": "DAILY",
+    "reminderTime": "06:00",
+    "userId": "system",
+    "createdAt": 1700000000000,
+    "isActive": true,
+    "participantCount": 1247,
+    "todayCompletions": 892
+  },
+  {
+    "id": "habit_2", 
+    "title": "Read 10 pages",
+    "description": "Build a daily reading habit",
+    "category": "LEARNING",
+    "frequency": "DAILY", 
+    "reminderTime": "20:00",
+    "userId": "system",
+    "createdAt": 1700000000000,
+    "isActive": true,
+    "participantCount": 856,
+    "todayCompletions": 623
+  },
+  {
+    "id": "habit_3",
+    "title": "30-minute workout", 
+    "description": "Stay fit with daily exercise",
+    "category": "FITNESS",
+    "frequency": "DAILY",
+    "reminderTime": "07:00", 
+    "userId": "system",
+    "createdAt": 1700000000000,
+    "isActive": true,
+    "participantCount": 2103,
+    "todayCompletions": 1456
+  },
+  {
+    "id": "habit_4",
+    "title": "Meditate 10 minutes",
+    "description": "Daily mindfulness practice",
+    "category": "MINDFULNESS", 
+    "frequency": "DAILY",
+    "reminderTime": "08:00",
+    "userId": "system", 
+    "createdAt": 1700000000000,
+    "isActive": true,
+    "participantCount": 743,
+    "todayCompletions": 521
+  },
+  {
+    "id": "habit_5",
+    "title": "Drink 8 glasses of water",
+    "description": "Stay hydrated throughout the day", 
+    "category": "HEALTH",
+    "frequency": "DAILY",
+    "reminderTime": "09:00",
+    "userId": "system",
+    "createdAt": 1700000000000, 
+    "isActive": true,
+    "participantCount": 1892,
+    "todayCompletions": 1234
+  }
+]

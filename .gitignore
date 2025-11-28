@@ -1,0 +1,23 @@
+# Security - Environment Variables
+.env
+.env.local
+.env.production
+
+# Firebase - Sensitive Configuration
+google-services.json
+
+# Build
+build/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+gradle.properties
+
+# Local
+local.properties
